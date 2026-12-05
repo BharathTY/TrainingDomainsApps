@@ -7,7 +7,7 @@ const USER_MANAGEMENT_PORTAL = {
   name: "User Management Portal",
   description: "Users, roles, and access.",
   themeColor: "#1d4ed8",
-  href: "http://103.182.211.220:5555/",
+  href: "http://106.51.80.18:5555",
   external: true,
 } as const
 
